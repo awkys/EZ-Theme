@@ -1,0 +1,324 @@
+<div class="ios-tutorial">
+<h2>📥 <span class="highlight-title">1. 下载安装 Shadowrocket</span></h2>
+<p>- 需要登录下面的 <strong class="highlight">海外苹果账号</strong>才可以下载 Shadowrocket，登录后重启一下苹果商店</p>
+<p>- 本站节点已升级到最新加密协议，旧版 Shadowrocket 可能无法连接或出现错误，请 <strong class="highlight">重新下载【最新版】Shadowrocket</strong></p>
+
+<div class="apple-account-notice">
+<div class="apple-account-notice-title">
+<span class="apple-account-notice-icon">🚀</span>
+<span>苹果账号使用提醒</span>
+</div>
+<div class="apple-account-notice-list">
+<div class="apple-account-notice-item">
+<span class="apple-account-notice-number">1</span>
+<span class="apple-account-notice-text">苹果商店语言变成<strong class="apple-account-notice-blue">非中文</strong>，才表示登录成功。</span>
+</div>
+<div class="apple-account-notice-item">
+<span class="apple-account-notice-number">2</span>
+<span class="apple-account-notice-text">请认准应用名称：<strong class="apple-account-notice-blue">Shadowrocket</strong>，全英文才对。</span>
+</div>
+<div class="apple-account-notice-item">
+<span class="apple-account-notice-number">3</span>
+<span class="apple-account-notice-text">下载 Shadowrocket 后，请立即退出我们的苹果账号。</span>
+</div>
+</div>
+</div>
+
+<div class="apple-account-card">
+<div class="apple-account-card-inner">
+<a href="https://apple.yavtn.com/share/aiPpQljnFJ" target="_blank" rel="noopener noreferrer" class="apple-account-button">点击查看苹果账号</a>
+</div>
+</div>
+
+<p>登录账号方法：</p>
+<img src="https://bun.tannel.asia/study/ios-1.jpg" class="tutorial-img" alt="苹果账号登录方法">
+
+<h2>🚀 <span class="highlight-title">2. 导入节点</span></h2>
+<p class="font-size-h3 pb-2">添加节点：请用苹果自带 <code>Safari 浏览器</code>登录网站 -&gt; <code>点击下面按钮导入线路</code> -&gt; <code>允许 VPN 验证</code>，即可连接!</p>
+
+<a href="shadowrocket://add/sub://{{safeBase64SubscribeUrl}}?remark={{siteName}}" class="shadow-import-link">
+<span class="btn shadow-btn">
+<img src="https://bun.cetkny.store/study/shadowrocket.png" alt="Shadowrocket Logo" class="shadow-icon">
+一键导入到 Shadowrocket
+</span>
+</a>
+
+<p class="font-size-h3 pb-2">如果无法导入：请用手机流量、换个 WiFi 或换个时间点重新导入</p>
+
+<div class="step">
+<p class="manual-subscribe-description">如果无法一键导入，可以手动配置订阅：</p>
+<button class="btn btn-hero-primary" onclick="copy('{{subscribeUrl}}')"><i class="far fa fa-copy"></i> 点击复制订阅地址</button>
+<img src="https://bun.tannel.asia/study/ios-sub.jpg" class="tutorial-img manual-subscribe-image" alt="手动配置订阅教程">
+</div>
+
+<h2>🔄 <span class="highlight-title">3. 设置每小时自动更新订阅</span></h2>
+<div class="auto-update-step">
+<p>打开 Shadowrocket 底栏 <code>设置</code>，向下滑动找到 <code>更新</code>，点击 <code>订阅</code>。</p>
+<p>开启 <code>打开时更新</code> 和 <code>自动后台更新</code>，将 <code>间隔</code> 设为 <code>1</code>（小时）。</p>
+<p>设置完成后返回即可，Shadowrocket 会在打开时及后台自动更新订阅。</p>
+</div>
+</div>
+
+<style>
+.ios-tutorial {
+font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+color: #1c1c1e;
+max-width: 720px;
+margin: 0 auto;
+padding: 20px;
+background: #f8f8f8;
+border-radius: 20px;
+box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.ios-tutorial h2 {
+font-size: 22px;
+margin: 25px 0 12px;
+color: #111;
+font-weight: 600;
+}
+
+.highlight-title {
+color: #007aff;
+}
+
+.highlight {
+font-weight: 700;
+color: #007aff;
+}
+
+.apple-account-notice {
+margin: 18px 0 14px;
+padding: 18px;
+background: linear-gradient(135deg, #eef5ff 0%, #f7faff 100%);
+border: 1px solid #c9dcff;
+border-left: 4px solid #007aff;
+border-radius: 14px;
+box-shadow: 0 4px 14px rgba(0, 122, 255, 0.08);
+}
+
+.apple-account-notice-title {
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 9px;
+margin-bottom: 16px;
+color: #1c1c1e;
+font-size: 19px;
+font-weight: 700;
+text-align: center;
+}
+
+.apple-account-notice-icon {
+font-size: 28px;
+line-height: 1;
+}
+
+.apple-account-notice-list {
+display: flex;
+flex-direction: column;
+gap: 13px;
+}
+
+.apple-account-notice-item {
+display: flex;
+align-items: flex-start;
+gap: 11px;
+}
+
+.apple-account-notice-number {
+display: inline-flex;
+flex: 0 0 28px;
+width: 28px;
+height: 28px;
+align-items: center;
+justify-content: center;
+margin-top: 1px;
+color: #fff;
+font-size: 14px;
+font-weight: 700;
+background: #4d7df3;
+border-radius: 50%;
+}
+
+.apple-account-notice-text {
+color: #333;
+font-size: 15px;
+line-height: 1.75;
+}
+
+.apple-account-notice-blue {
+color: #007aff;
+font-weight: 700;
+}
+
+.apple-account-card {
+width: 100%;
+max-width: 600px;
+border: 1px solid #e0e0e0;
+border-radius: 8px;
+overflow: hidden;
+}
+
+.apple-account-card-inner {
+padding: 28px 16px;
+background: #fafafa;
+text-align: center;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+.apple-account-button {
+display: inline-block;
+padding: 12px 28px;
+color: #fff;
+font-size: 15px;
+font-weight: 500;
+text-decoration: none;
+background: #007aff;
+border-radius: 8px;
+box-shadow: 0 4px 10px rgba(0, 122, 255, 0.2);
+transition: all 0.2s ease;
+}
+
+.apple-account-button:hover {
+color: #fff;
+background: #0062cc;
+transform: translateY(-1px);
+}
+
+.shadow-import-link {
+display: block;
+text-align: center;
+text-decoration: none;
+}
+
+.shadow-btn {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+gap: 6px;
+padding: 12px 24px;
+color: #fff;
+font-size: 14px;
+text-transform: none;
+background: #07c160;
+border: none;
+border-radius: 10px;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+cursor: pointer;
+transition: all 0.2s ease-in-out;
+}
+
+.shadow-btn:hover {
+background: #059f50;
+}
+
+.shadow-icon {
+width: 20px;
+height: 20px;
+margin-right: 6px;
+vertical-align: middle;
+}
+
+.tutorial-img {
+display: block;
+width: 100%;
+max-width: 380px;
+margin: 12px auto;
+border-radius: 20px;
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.step {
+margin: 20px 0;
+padding: 18px;
+text-align: center;
+background: #e6f9e6;
+border-radius: 18px;
+box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.manual-subscribe-description {
+text-align: left;
+}
+
+.manual-subscribe-image {
+max-width: 100%;
+margin-top: 15px;
+}
+
+.auto-update-step {
+margin: 20px 0;
+padding: 18px;
+background: #eef7ff;
+border: 1px solid #cfe4ff;
+border-radius: 18px;
+box-shadow: 0 2px 8px rgba(0, 122, 255, 0.06);
+}
+
+.auto-update-step p {
+margin: 0 0 12px;
+color: #333;
+font-size: 15px;
+line-height: 1.8;
+}
+
+.auto-update-step p:last-child {
+margin-bottom: 0;
+}
+
+.auto-update-step code {
+display: inline-block;
+margin: 0 2px;
+padding: 2px 7px;
+color: #007aff;
+font-family: inherit;
+font-size: 14px;
+background: #e1efff;
+border-radius: 6px;
+}
+
+@media (max-width: 600px) {
+.ios-tutorial {
+padding: 15px;
+border-radius: 14px;
+}
+
+.apple-account-notice {
+padding: 15px;
+}
+
+.apple-account-notice-title {
+font-size: 17px;
+}
+
+.apple-account-notice-text {
+font-size: 14px;
+line-height: 1.65;
+}
+
+.apple-account-notice-number {
+flex-basis: 26px;
+width: 26px;
+height: 26px;
+font-size: 13px;
+}
+
+.apple-account-card-inner {
+padding: 24px 12px;
+}
+
+.auto-update-step {
+padding: 15px;
+}
+
+.auto-update-step p {
+font-size: 14px;
+line-height: 1.7;
+}
+
+.auto-update-step code {
+font-size: 13px;
+}
+}
+</style>

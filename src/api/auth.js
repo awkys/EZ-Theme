@@ -184,7 +184,7 @@ export const login = async (loginData) => {
   }
   
   if (!responseData || !(responseData.token || responseData.auth_data)) {
-    throw new Error('登录数据不完整');
+    throw new Error('当前浏览器无法完成登录，请复制网站链接并在手机浏览器中打开后重新登录');
   }
   
   const handledResponse = handleLoginSuccess(responseData, rememberMe);
